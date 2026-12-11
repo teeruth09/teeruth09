@@ -32,12 +32,8 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" alt="figma" style="width:50px;height:50px;">
   <img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" alt="git" style="width:50px;height:50px;">
   <img src="https://github.com/devicons/devicon/blob/master/icons/docker/docker-original.svg" alt="docker" style="width:50px;height:50px;">
-
-
-
-
 </div>
 
 ### 🔥: My Stats:
 [![GitHub Streak](https://streak-stats.demolab.com/?user=teeruth09)](https://git.io/streak-stats)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=teeruth09)](https://github.com/anuraghazra/github-readme-stats)
+![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=teeruth09&theme=light)
